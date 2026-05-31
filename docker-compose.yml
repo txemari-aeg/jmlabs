@@ -14,3 +14,10 @@ services:
       - N8N_SECURE_COOKIE=false
     volumes:
       - /mnt/data/n8n_data:/home/node/.n8n
+
+  juice-shop:
+    image: bkimminich/juice-shop
+    container_name: jmjuiceshop
+    restart: always
+    ports:
+      - "3000:3000
